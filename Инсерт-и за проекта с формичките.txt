@@ -1,0 +1,93 @@
+👩‍🎓 Students
+Name	Age	Email	Phone
+Anna Petrova	10	anna.p@email.com	0899123456
+Boris Ivanov	12	boris12@email.com	0888123456
+Galin Todorov	9	galin.tod@email.com	0899333322
+Elena Georgieva	11	elena.g@email.com	0877345678
+Viktor Dimitrov	13	viktor.d@email.com	0888111222
+Kristina Mihaylova 10	kristina.m@email.com	0899654321
+Martin Kolev	 11	martin.k@email.com	0888234567
+Teodora Ivanova	 12	teodora.i@email.com	0877123456
+Dimitar Stanchev 13	dimitar.s@email.com	0899888777
+Radostina Petrova 9	radostina.p@email.com	0888123123
+
+🧑‍🏫 Teachers
+Name	Email
+Maria Stoyanova	maria.s@school.bg
+Petar Georgiev	petar.g@school.bg
+Ivanka Koleva	ivanka.k@school.bg
+Stoyan Ivanov	stoyan.i@school.bg
+Desislava Taseva desislava.t@school.bg
+Kalina Petrova	kalina.p@school.bg
+Ivan Dimitrov	ivan.d@school.bg
+Nadezhda Veleva	nadezhda.v@school.bg
+Georgi Stoychev	georgi.s@school.bg
+Tsvetelina Borisova tsveti.b@school.bg
+
+
+🎯 Activities
+Name	Description
+Art Workshop	Drawing, painting, crafts
+Math Club	Math puzzles, olympiads
+Theater Club	Acting and stage performances
+Coding for Kids	Scratch and basic programming
+Music Group	Singing and instrument practice
+Science Lab	Experiments, chemistry & physics
+Art & Imagination Creative drawing and storytelling
+Chess Strategy	Thinking games and tournaments
+Theater & Math	Math problems in story-based acting
+Coding Lab	Algorithms, logic, and Python basics
+Eco Workshop	Ecology, recycling, nature activities
+
+👥 Groups
+Name	        Activity (за справка)
+Drawing Kids	Art Workshop
+Scratch Juniors	Coding for Kids
+Math Explorers	Math Club
+Little Actors	Theater Club
+Music Stars	Music Group
+Future Scientists	Science Lab, Eco Workshop
+Creative Champs	Art & Imagination, Theater & Math
+Logic Masters	Chess Strategy, Coding Lab
+Eco Explorers	Eco Workshop, Art & Imagination
+Brainy Performers	Theater & Math, Science Lab
+
+
+📅 Schedules
+Group (справка)	Date + Time	        Room
+Drawing Kids	2025-06-24 14:00	A101
+Scratch Juniors	2025-06-25 16:00	B202
+Math Explorers	2025-06-26 15:30	C303
+Little Actors	2025-06-27 10:00	D404
+Music Stars	2025-06-28 13:00	E505
+Future Scientists 2025-07-01 14:00	 F101
+Creative Champs	2025-07-02 16:30	G202
+Logic Masters	2025-07-03 15:00	H303
+Eco Explorers	2025-07-04 10:30	I404
+Brainy Performers 2025-07-05 13:00	J505
+
+
+
+
+
+
+👩‍🏫📌 TeacherActivities
+Teacher (име)	Activity
+Maria Stoyanova	Art Workshop
+Petar Georgiev	Math Club
+Ivanka Koleva	Theater Club
+Stoyan Ivanov	Coding for Kids
+Desislava Taseva	Music Group
+
+👧👦 StudentGroups
+
+    Свържи ученици с групи. Всеки ученик може да участва в 1 или повече.
+
+Student	Group
+Anna Petrova	Drawing Kids
+Boris Ivanov	Math Explorers
+Galin Todorov	Scratch Juniors
+Elena Georgieva	Little Actors
+Viktor Dimitrov	Music Stars
+Anna Petrova	Music Stars
+Boris Ivanov	Scratch Juniors
